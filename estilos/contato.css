@@ -1,0 +1,58 @@
+#formulario{
+    max-width: 400px;
+    margin: 50px auto;
+    background-color:#023d53;
+    padding: 20px;
+    color: white;
+    font-family:tahoma;
+}
+fieldset{
+    margin: 10px;
+    padding: 10px;
+}
+fieldset legend{
+    font-size: 18px;
+    padding: 5px;
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="date"],
+button,
+textarea,
+select{
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    display: inline-block;
+    border: 1px solid black;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+#resposta,
+#pNome,
+#pEmail,
+#pData,
+#pDestino,
+#pMensagem{
+    text-align: center;
+}
+
+@media (max-width: 767px){
+
+    #formulario{
+        width: 90%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    fieldset{
+        margin: 0;
+        padding: 10px;
+    }
+
+    fieldset legend{
+        font-size: 16px;
+    }
+}

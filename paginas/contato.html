@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="short icon" href="../imagens/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="../estilos/layout.css">
+    <link rel="stylesheet" type="text/css" href="../estilos/contato.css">
+
+</head>
+<body>
+    <header>
+        <figure>
+            <img class="logo" src="../imagens/Logotipoo.png">
+        </figure>
+        <h1>Entre em contato com a Agência!</h1>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="../index.html">INÍCIO</a></li>
+            <li class="dropdown">
+                <a href="#">DESTINOS</a>
+                <ul class="submenu">
+                    <li><a href="../paginas/nacionais.html">NACIONAIS</a></li>
+                    <li><a href="../paginas/internacionais.html">INTERNACIONAIS</a></li>  
+                </ul>
+            </li>
+            <li><a href="paginas/contato.html">CONTATO</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form id="formulario" action="formulario.html" method="post">
+            <fieldset>
+                <legend>Solicite seu Orçamento</legend>
+                <label for="lbNome">Nome Completo:</label>
+                <input type="text" id="ipNome" name="ipNome" required>
+    
+                <label for="lbEmail">Email:</label>
+                <input type="email" id="ipEmail" name="ipEmail" required>
+
+                <label for="lbDtPrevista">Data prevista da viagem:</label>
+                <input type="date" id="ipDtPrevista" name="ipDtPrevista" required>
+    
+                <label for="lbDestino">Destino planejado:</label>
+                <textarea name="destino" id="Destino" rows="1"></textarea>
+
+                <label for="lbMensagem">Mensagem:</label>
+                <textarea name="mensagem" id="Mensagem" rows="4"></textarea>
+              
+                <button onclick="enviarDadosForm(event)">ENVIAR</button>
+                <button type="reset">LIMPAR</button>
+
+            </fieldset>
+            <br>
+            <br>
+
+        </form>
+        <br>
+        <h2 id="resposta"></h2> 
+        <p id="pNome"></p>
+        <p id="pEmail"></p>
+        <p id="pData"></p>
+        <p id="pDestino"></p>
+        <p id="pMensagem"></p>
+        <br>
+        <button id="btnConfirmar" onclick="confirmarDados()" style="display:none;">CONFIRMAR DADOS</button>
+    </main>
+
+    <footer>
+        <p>Boituva - SP</p>
+        <p>Instagram: <a href="https://www.instagram.com/?hl=pt-br" target="_blank">@agenciaexplora</a></p>
+        <br>
+        <p class="copy">Desenvolvido por Milena Molina &copy;2026</p>
+    </footer>
+    
+    <script src="../script/form.js">
+    </script>
+
+</body>
+</html>
